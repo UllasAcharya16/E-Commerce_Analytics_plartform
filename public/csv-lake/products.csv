@@ -1,0 +1,51 @@
+product_id,product_name,category,price,stock
+PROD-0001,Wireless Headphones,Electronics,24.26,34
+PROD-0002,Smart Watch,Electronics,105.46,158
+PROD-0003,Bluetooth Speaker,Electronics,27.12,179
+PROD-0004,Mechanical Keyboard,Electronics,96.12,59
+PROD-0005,Gaming Mouse,Electronics,53.74,63
+PROD-0006,LED Monitor,Electronics,63.39,46
+PROD-0007,USB-C Hub,Electronics,94.68,169
+PROD-0008,Smartphone Stand,Electronics,46.8,202
+PROD-0009,Portable Charger,Electronics,58.99,44
+PROD-0010,Laptop Sleeve,Electronics,66.84,151
+PROD-0011,Leather Jacket,Fashion,25.77,96
+PROD-0012,Denim Jeans,Fashion,43.14,150
+PROD-0013,Slim Fit Shirt,Fashion,30.26,125
+PROD-0014,Running Shoes,Fashion,26.8,52
+PROD-0015,Designer Sunglasses,Fashion,41.6,170
+PROD-0016,Woolen Scarf,Fashion,101.64,173
+PROD-0017,Cotton Hoodie,Fashion,87.48,65
+PROD-0018,Canvas Backpack,Fashion,90.26,202
+PROD-0019,Classic Belt,Fashion,87.76,73
+PROD-0020,Suede Boots,Fashion,104.47,24
+PROD-0021,Coffee Maker,Home,36.94,191
+PROD-0022,Air Purifier,Home,26.08,88
+PROD-0023,Desk Lamp,Home,53.7,29
+PROD-0024,Memory Foam Pillow,Home,100.7,25
+PROD-0025,Ceramic Vase,Home,31.35,127
+PROD-0026,Scented Candle Set,Home,87.75,60
+PROD-0027,Kitchen Knife Block,Home,31.9,176
+PROD-0028,Throw Blanket,Home,53.3,144
+PROD-0029,Robotic Vacuum,Home,109.96,175
+PROD-0030,Storage Baskets,Home,58.07,51
+PROD-0031,Data Engineering Guide,Books,24.57,63
+PROD-0032,SQL Performance Tuning,Books,28.84,124
+PROD-0033,Modern Cloud Architectures,Books,105.14,74
+PROD-0034,Product Management 101,Books,20.01,66
+PROD-0035,Enterprise SaaS Blueprint,Books,36.92,130
+PROD-0036,Machine Learning Models,Books,80.6,208
+PROD-0037,Algorithm Design,Books,83.94,198
+PROD-0038,The E-Commerce Revolution,Books,108.18,96
+PROD-0039,History of Silicon Valley,Books,55.75,74
+PROD-0040,Clean Code Practices,Books,16.8,170
+PROD-0041,Yoga Mat,Sports,85.27,52
+PROD-0042,Dumbbell Set,Sports,86.23,39
+PROD-0043,Stainless Water Bottle,Sports,89.46,32
+PROD-0044,Resistance Bands,Sports,58.85,196
+PROD-0045,Running Shorts,Sports,53,134
+PROD-0046,Gym Bag,Sports,79.65,164
+PROD-0047,Cycling Helmet,Sports,68.09,107
+PROD-0048,Hiking Poles,Sports,101.57,201
+PROD-0049,Sports Towel,Sports,24.46,160
+PROD-0050,Jump Rope,Sports,81.9,95

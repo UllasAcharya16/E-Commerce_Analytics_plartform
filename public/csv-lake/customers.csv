@@ -1,0 +1,101 @@
+customer_id,customer_name,email,city,country,created_at
+CUST-0001,Stephanie Thomas,stephanie.thomas1@example.com,Sydney,Australia,2026-02-25T04:48:02.916Z
+CUST-0002,Nicole Garcia,nicole.garcia2@example.com,Los Angeles,United States,2025-06-08T15:16:01.067Z
+CUST-0003,James Garcia,james.garcia3@example.com,Manchester,United Kingdom,2025-11-25T23:43:10.361Z
+CUST-0004,Charles Martin,charles.martin4@example.com,Munich,Germany,2025-06-30T14:55:51.715Z
+CUST-0005,Amanda Rodriguez,amanda.rodriguez5@example.com,Munich,Germany,2025-08-26T14:25:12.163Z
+CUST-0006,Sarah Hernandez,sarah.hernandez6@example.com,Vancouver,Canada,2025-08-06T06:02:10.909Z
+CUST-0007,William Williams,william.williams7@example.com,Chicago,United States,2025-09-30T06:14:34.464Z
+CUST-0008,Melissa Williams,melissa.williams8@example.com,Toronto,Canada,2025-06-11T14:32:30.812Z
+CUST-0009,Karen Lopez,karen.lopez9@example.com,Chicago,United States,2025-06-19T07:34:37.072Z
+CUST-0010,Daniel Martin,daniel.martin10@example.com,Berlin,Germany,2026-01-31T16:15:32.203Z
+CUST-0011,Ashley Gonzalez,ashley.gonzalez11@example.com,Munich,Germany,2025-10-19T13:24:00.000Z
+CUST-0012,Joseph Williams,joseph.williams12@example.com,Vancouver,Canada,2026-05-06T17:02:10.461Z
+CUST-0013,David Lopez,david.lopez13@example.com,Melbourne,Australia,2026-05-06T21:39:22.556Z
+CUST-0014,David Jones,david.jones14@example.com,New York,United States,2025-10-21T22:56:44.736Z
+CUST-0015,Daniel Garcia,daniel.garcia15@example.com,Sydney,Australia,2026-01-22T06:36:41.722Z
+CUST-0016,William Brown,william.brown16@example.com,Lyon,France,2026-02-09T01:51:31.196Z
+CUST-0017,Daniel Anderson,daniel.anderson17@example.com,Los Angeles,United States,2026-03-08T20:08:39.734Z
+CUST-0018,William Jones,william.jones18@example.com,New York,United States,2026-03-01T14:08:26.552Z
+CUST-0019,Stephanie Thomas,stephanie.thomas19@example.com,Lyon,France,2025-07-16T13:43:10.828Z
+CUST-0020,Michael Wilson,michael.wilson20@example.com,Manchester,United Kingdom,2026-02-27T15:25:10.816Z
+CUST-0021,Nicole Hernandez,nicole.hernandez21@example.com,Munich,Germany,2025-12-09T13:51:58.047Z
+CUST-0022,Charles Johnson,charles.johnson22@example.com,Toronto,Canada,2025-06-09T21:28:32.499Z
+CUST-0023,Jessica Taylor,jessica.taylor23@example.com,Paris,France,2025-11-03T05:18:04.497Z
+CUST-0024,Charles Martin,charles.martin24@example.com,Paris,France,2025-12-22T06:19:41.396Z
+CUST-0025,Michael Jones,michael.jones25@example.com,Los Angeles,United States,2025-11-13T09:09:02.017Z
+CUST-0026,Joseph Rodriguez,joseph.rodriguez26@example.com,Tokyo,Japan,2025-08-17T04:12:07.738Z
+CUST-0027,Daniel Smith,daniel.smith27@example.com,Munich,Germany,2025-12-31T10:33:31.036Z
+CUST-0028,Charles Davis,charles.davis28@example.com,Paris,France,2026-05-28T18:54:38.812Z
+CUST-0029,Jane Smith,jane.smith29@example.com,Tokyo,Japan,2026-05-07T12:23:33.530Z
+CUST-0030,John Gonzalez,john.gonzalez30@example.com,Chicago,United States,2025-06-12T07:17:47.221Z
+CUST-0031,William Miller,william.miller31@example.com,Vancouver,Canada,2025-08-02T14:16:59.214Z
+CUST-0032,Thomas Jones,thomas.jones32@example.com,Manchester,United Kingdom,2026-05-07T02:48:38.343Z
+CUST-0033,Stephanie Thomas,stephanie.thomas33@example.com,Berlin,Germany,2025-08-18T17:58:04.916Z
+CUST-0034,Charles Thomas,charles.thomas34@example.com,Manchester,United Kingdom,2025-11-21T03:48:05.688Z
+CUST-0035,Daniel Wilson,daniel.wilson35@example.com,Munich,Germany,2025-06-19T13:33:40.310Z
+CUST-0036,James Taylor,james.taylor36@example.com,Sydney,Australia,2025-11-10T20:02:04.851Z
+CUST-0037,David Lopez,david.lopez37@example.com,Osaka,Japan,2025-07-24T09:50:36.102Z
+CUST-0038,Amanda Thomas,amanda.thomas38@example.com,Melbourne,Australia,2025-12-10T00:52:29.336Z
+CUST-0039,Michael Martinez,michael.martinez39@example.com,Lyon,France,2026-03-14T21:20:51.573Z
+CUST-0040,Robert Garcia,robert.garcia40@example.com,Sydney,Australia,2026-01-29T14:21:08.667Z
+CUST-0041,Jane Davis,jane.davis41@example.com,Chicago,United States,2026-04-11T11:37:26.665Z
+CUST-0042,Emily Garcia,emily.garcia42@example.com,Manchester,United Kingdom,2025-07-28T11:54:06.508Z
+CUST-0043,John Johnson,john.johnson43@example.com,Munich,Germany,2026-05-08T22:31:37.246Z
+CUST-0044,Jane Wilson,jane.wilson44@example.com,Berlin,Germany,2025-07-24T21:28:20.116Z
+CUST-0045,Emily Martin,emily.martin45@example.com,Chicago,United States,2025-12-27T08:30:13.386Z
+CUST-0046,Jessica Smith,jessica.smith46@example.com,Vancouver,Canada,2025-10-02T04:00:28.588Z
+CUST-0047,Michael Gonzalez,michael.gonzalez47@example.com,Manchester,United Kingdom,2026-02-12T01:16:16.451Z
+CUST-0048,Nicole Garcia,nicole.garcia48@example.com,New York,United States,2025-12-23T15:50:20.983Z
+CUST-0049,Jane Jones,jane.jones49@example.com,New York,United States,2026-01-26T18:42:43.819Z
+CUST-0050,Amanda Hernandez,amanda.hernandez50@example.com,Berlin,Germany,2025-08-17T14:11:35.531Z
+CUST-0051,David Thomas,david.thomas51@example.com,Sydney,Australia,2026-05-27T04:41:24.066Z
+CUST-0052,Thomas Brown,thomas.brown52@example.com,Sydney,Australia,2025-06-18T13:26:01.203Z
+CUST-0053,Stephanie Taylor,stephanie.taylor53@example.com,London,United Kingdom,2025-09-16T16:21:12.999Z
+CUST-0054,Emily Brown,emily.brown54@example.com,Osaka,Japan,2026-06-03T03:58:47.859Z
+CUST-0055,William Anderson,william.anderson55@example.com,London,United Kingdom,2025-09-13T02:01:17.467Z
+CUST-0056,Jessica Johnson,jessica.johnson56@example.com,Sydney,Australia,2025-07-06T01:01:40.638Z
+CUST-0057,Sarah Lopez,sarah.lopez57@example.com,Tokyo,Japan,2026-04-14T22:12:31.390Z
+CUST-0058,Jane Thomas,jane.thomas58@example.com,Sydney,Australia,2025-11-18T14:26:20.712Z
+CUST-0059,Emily Anderson,emily.anderson59@example.com,London,United Kingdom,2026-05-17T00:00:06.101Z
+CUST-0060,Ashley Davis,ashley.davis60@example.com,Melbourne,Australia,2025-11-22T10:53:22.289Z
+CUST-0061,Nicole Jones,nicole.jones61@example.com,New York,United States,2025-08-16T21:26:26.734Z
+CUST-0062,Karen Martinez,karen.martinez62@example.com,Melbourne,Australia,2026-01-22T19:00:21.752Z
+CUST-0063,Jane Garcia,jane.garcia63@example.com,Berlin,Germany,2026-02-02T16:28:29.733Z
+CUST-0064,Nicole Hernandez,nicole.hernandez64@example.com,Berlin,Germany,2026-02-01T19:47:37.817Z
+CUST-0065,Sarah Anderson,sarah.anderson65@example.com,Manchester,United Kingdom,2025-07-06T22:25:39.080Z
+CUST-0066,Thomas Martin,thomas.martin66@example.com,Vancouver,Canada,2026-05-24T20:07:27.796Z
+CUST-0067,Melissa Garcia,melissa.garcia67@example.com,Paris,France,2026-06-02T10:07:29.643Z
+CUST-0068,Charles Hernandez,charles.hernandez68@example.com,Munich,Germany,2025-12-12T05:41:12.811Z
+CUST-0069,Jessica Davis,jessica.davis69@example.com,Osaka,Japan,2025-11-27T22:08:19.713Z
+CUST-0070,David Jones,david.jones70@example.com,Osaka,Japan,2025-11-02T08:20:21.302Z
+CUST-0071,Michael Martin,michael.martin71@example.com,Melbourne,Australia,2025-11-24T01:19:16.781Z
+CUST-0072,Charles Garcia,charles.garcia72@example.com,Osaka,Japan,2025-12-15T18:36:44.164Z
+CUST-0073,David Williams,david.williams73@example.com,Chicago,United States,2025-09-08T20:40:53.856Z
+CUST-0074,Jessica Wilson,jessica.wilson74@example.com,Los Angeles,United States,2025-07-22T13:20:13.464Z
+CUST-0075,Robert Davis,robert.davis75@example.com,New York,United States,2025-12-12T14:01:21.192Z
+CUST-0076,Sarah Smith,sarah.smith76@example.com,Melbourne,Australia,2026-04-24T10:15:38.057Z
+CUST-0077,Melissa Lopez,melissa.lopez77@example.com,Berlin,Germany,2025-06-30T01:28:12.314Z
+CUST-0078,Amanda Williams,amanda.williams78@example.com,Munich,Germany,2025-09-02T02:05:45.644Z
+CUST-0079,Jane Taylor,jane.taylor79@example.com,Melbourne,Australia,2026-05-02T16:21:54.985Z
+CUST-0080,Daniel Lopez,daniel.lopez80@example.com,Chicago,United States,2025-08-29T19:39:30.155Z
+CUST-0081,Jessica Gonzalez,jessica.gonzalez81@example.com,Vancouver,Canada,2025-09-05T22:41:11.975Z
+CUST-0082,John Gonzalez,john.gonzalez82@example.com,Manchester,United Kingdom,2026-04-12T21:20:20.820Z
+CUST-0083,Stephanie Martinez,stephanie.martinez83@example.com,New York,United States,2026-03-09T02:47:34.743Z
+CUST-0084,David Taylor,david.taylor84@example.com,Los Angeles,United States,2025-08-04T19:48:37.437Z
+CUST-0085,Emily Smith,emily.smith85@example.com,Chicago,United States,2026-03-15T05:26:25.631Z
+CUST-0086,Thomas Rodriguez,thomas.rodriguez86@example.com,London,United Kingdom,2026-01-13T21:37:53.603Z
+CUST-0087,Jessica Thomas,jessica.thomas87@example.com,Sydney,Australia,2026-04-26T07:28:04.572Z
+CUST-0088,Daniel Miller,daniel.miller88@example.com,Osaka,Japan,2025-11-26T23:28:44.461Z
+CUST-0089,Melissa Gonzalez,melissa.gonzalez89@example.com,Paris,France,2025-11-20T15:49:56.680Z
+CUST-0090,James Jones,james.jones90@example.com,Paris,France,2026-02-19T22:35:56.501Z
+CUST-0091,Stephanie Martinez,stephanie.martinez91@example.com,Chicago,United States,2025-11-20T11:12:18.549Z
+CUST-0092,William Davis,william.davis92@example.com,New York,United States,2026-04-17T00:09:21.994Z
+CUST-0093,Thomas Lopez,thomas.lopez93@example.com,Vancouver,Canada,2026-03-15T11:35:59.295Z
+CUST-0094,Stephanie Hernandez,stephanie.hernandez94@example.com,Melbourne,Australia,2026-01-06T19:25:23.770Z
+CUST-0095,John Brown,john.brown95@example.com,Vancouver,Canada,2026-03-19T03:33:41.295Z
+CUST-0096,James Taylor,james.taylor96@example.com,Osaka,Japan,2026-03-28T14:09:41.939Z
+CUST-0097,Nicole Rodriguez,nicole.rodriguez97@example.com,Osaka,Japan,2025-11-03T02:19:46.912Z
+CUST-0098,Amanda Hernandez,amanda.hernandez98@example.com,Osaka,Japan,2025-09-20T19:56:40.963Z
+CUST-0099,Jessica Rodriguez,jessica.rodriguez99@example.com,New York,United States,2026-05-05T17:47:08.220Z
+CUST-0100,Amanda Jackson,amanda.jackson100@example.com,Osaka,Japan,2026-01-17T14:55:04.807Z
